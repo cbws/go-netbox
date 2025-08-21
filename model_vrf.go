@@ -288,7 +288,7 @@ func (o *VRF) UnmarshalJSON(data []byte) (err error) {
 		"url",
 		"display",
 		"name",
-		"prefix_count",
+		//"prefix_count",
 	}
 
 	allProperties := make(map[string]interface{})
